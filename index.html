@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#6b1d2a" />
+  <title>Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Montserrat:wght@300;400;500;600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Splash Screen -->
+  <div class="splash-screen" id="splashScreen">
+    <div class="splash-content">
+      <!-- Lord Ganesha -->
+      <div class="splash-ganesha">
+        <img src="ganesha-circle.png" alt="Lord Ganesha" class="splash-ganesha-img" />
+      </div>
+
+      <!-- Names & Monogram -->
+      <div class="splash-names">
+        <span class="splash-letter splash-y">Y</span>
+        <span class="splash-amp">&</span>
+        <span class="splash-letter splash-g">G</span>
+      </div>
+      <div class="splash-tagline">are getting married</div>
+      <div class="splash-shimmer"></div>
+    </div>
+  </div>
+
+  <!-- Music Toggle -->
+  <button class="music-toggle" id="musicToggle" aria-label="Toggle music">
+    <span class="music-icon music-off">♪</span>
+    <span class="music-bars">
+      <span></span><span></span><span></span><span></span>
+    </span>
+  </button>
+
+  <!-- Floating Petals Container (JS fills this) -->
+  <div class="floating-petals" id="floatingPetals"></div>
+
+  <!-- Gold Sparkles Container -->
+  <div class="sparkle-container" id="sparkleContainer"></div>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero" class="hero">
+    <div class="hero-overlay"></div>
+    <!-- Real Temple Image Background -->
+    <div class="temple-bg">
+      <img src="temple.jpg" alt="" class="temple-img" />
+      <div class="temple-glow"></div>
+    </div>
+
+    <div class="hero-content" data-animate="fade-up">
+      <p class="hero-subtitle">Surrounded by the love of our families</p>
+      <h1 class="hero-names">
+        <span class="groom-name">Yoogen</span>
+        <span class="ampersand">&</span>
+        <span class="bride-name">Givaythaa</span>
+      </h1>
+      <p class="hero-tagline">Warmly invite you to witness our union</p>
+
+      <!-- Countdown Timer -->
+      <div class="countdown" id="countdown">
+        <div class="countdown-label">Counting down to forever</div>
+        <div class="countdown-boxes">
+          <div class="countdown-box">
+            <span class="countdown-num" id="cd-days">--</span>
+            <span class="countdown-unit">Days</span>
+          </div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-box">
+            <span class="countdown-num" id="cd-hours">--</span>
+            <span class="countdown-unit">Hours</span>
+          </div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-box">
+            <span class="countdown-num" id="cd-mins">--</span>
+            <span class="countdown-unit">Mins</span>
+          </div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-box">
+            <span class="countdown-num" id="cd-secs">--</span>
+            <span class="countdown-unit">Secs</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#our-story" class="scroll-cta">
+        <span>Discover Our Story</span>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </div>
+
+  </section>
+
+  <!-- ========== OUR STORY ========== -->
+  <section id="our-story" class="story-section">
+
+    <div class="section-header" data-animate="fade-up">
+      <p class="section-label">How It All Began</p>
+      <h2 class="section-title">Our Love Story</h2>
+      <div class="divider"><span class="divider-icon">❦</span></div>
+    </div>
+
+    <!-- Meet the Couple -->
+    <div class="couple-bios">
+      <!-- Groom -->
+      <div class="bio-card" data-animate="fade-right">
+        <div class="bio-photo-ring">
+          <div class="ring-spinner"></div>
+          <div class="ring-spinner ring-spinner-reverse"></div>
+          <div class="bio-photo-inner">
+            <img src="groom.jpg" alt="Yoogen" class="bio-photo" />
+          </div>
+        </div>
+        <h3 class="bio-name">Yoogen</h3>
+        <p class="bio-role">The Groom</p>
+        <p class="bio-desc">A dreamer with a heart full of ambition and a smile that lights up every room. From university days to building a career — always chasing purpose and love.</p>
+      </div>
+
+      <!-- Heart connector -->
+      <div class="bio-connector" data-animate="fade-up">
+        <div class="connector-heart">♥</div>
+      </div>
+
+      <!-- Bride -->
+      <div class="bio-card" data-animate="fade-left">
+        <div class="bio-photo-ring">
+          <div class="ring-spinner"></div>
+          <div class="ring-spinner ring-spinner-reverse"></div>
+          <div class="bio-photo-inner">
+            <img src="bride.jpg" alt="Givaythaa" class="bio-photo" />
+          </div>
+        </div>
+        <h3 class="bio-name">Givaythaa</h3>
+        <p class="bio-role">The Bride</p>
+        <p class="bio-desc">An independent woman, fearlessly chasing success and dreams. And yes — she's the one who proposed first, turning study notes into a forever love story.</p>
+      </div>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-line"></div>
+
+      <div class="timeline-item left" data-animate="fade-right">
+        <div class="timeline-dot">
+          <div class="dot-ring"></div>
+        </div>
+        <div class="timeline-card mehendi-border">
+          <div class="card-kumkum-tl"></div>
+          <div class="card-kumkum-br"></div>
+          <div class="card-paisley card-paisley-tl"></div>
+          <div class="card-paisley card-paisley-br"></div>
+          <span class="timeline-year">🎓 The Introduction</span>
+          <h3>A Friend's Favour</h3>
+          <p>It all started at university — a mutual friend thought we'd make great study partners. Little did anyone know, that casual introduction would change our lives forever.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item right" data-animate="fade-left">
+        <div class="timeline-dot">
+          <div class="dot-ring"></div>
+        </div>
+        <div class="timeline-card mehendi-border">
+          <div class="card-kumkum-tl"></div>
+          <div class="card-kumkum-br"></div>
+          <div class="card-paisley card-paisley-tl"></div>
+          <div class="card-paisley card-paisley-br"></div>
+          <span class="timeline-year">☕ The Spark</span>
+          <h3>From Notes to Conversations</h3>
+          <p>What began as sharing lecture notes turned into long conversations over coffee, late-night study sessions, and a connection that went far beyond the classroom.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item left" data-animate="fade-right">
+        <div class="timeline-dot">
+          <div class="dot-ring"></div>
+        </div>
+        <div class="timeline-card mehendi-border">
+          <div class="card-kumkum-tl"></div>
+          <div class="card-kumkum-br"></div>
+          <div class="card-paisley card-paisley-tl"></div>
+          <div class="card-paisley card-paisley-br"></div>
+          <span class="timeline-year">💕 The Journey</span>
+          <h3>Growing Together</h3>
+          <p>Through exams, graduations, new careers, and every chapter of life — we stood by each other. Every challenge only brought us closer, every joy was sweeter shared.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item right" data-animate="fade-left">
+        <div class="timeline-dot">
+          <div class="dot-ring"></div>
+        </div>
+        <div class="timeline-card mehendi-border">
+          <div class="card-kumkum-tl"></div>
+          <div class="card-kumkum-br"></div>
+          <div class="card-paisley card-paisley-tl"></div>
+          <div class="card-paisley card-paisley-br"></div>
+          <span class="timeline-year">💍 The Promise</span>
+          <h3>Forever Begins</h3>
+          <p>And now, surrounded by the love of family and friends, we're ready to begin the most beautiful chapter of all — a lifetime together.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== INVITATION CARD (Multi-Page) — ON HOLD ========== -->
+  <template id="invitation-on-hold">
+  <section id="invitation" class="invitation-section">
+    <div class="section-header" data-animate="fade-up">
+      <p class="section-label">You Are Cordially Invited</p>
+      <h2 class="section-title">The Invitation</h2>
+      <div class="divider"><span class="divider-icon">❦</span></div>
+    </div>
+
+    <div class="invitation-scene" data-animate="fade-up">
+      <div class="invitation-card-container" id="invitationCard">
+        <!-- Front Cover -->
+        <div class="card-front" id="cardFront">
+          <div class="card-front-inner">
+            <!-- Full cover image (zoomed to crop out hand/table/edges) -->
+            <div class="cover-bg-img"></div>
+            <!-- Soft overlay to mask original text in center -->
+            <div class="cover-text-mask"></div>
+
+            <!-- Our text on top -->
+            <div class="card-front-content">
+              <p class="cover-subtitle">You are invited to the wedding of</p>
+              <h3 class="card-front-title">Yoogen<span class="title-amp"> & </span>Givaythaa</h3>
+              <div class="card-front-line"></div>
+              <p class="cover-date">Date To Be Announced</p>
+            </div>
+
+            <p class="card-front-hint">
+              <span class="hint-icon">👆</span>
+              Tap to open
+            </p>
+          </div>
+          <div class="card-front-backface">
+            <div class="card-front-border"></div>
+            <div class="backface-mandala"></div>
+          </div>
+        </div>
+
+        <!-- Inner Content — Multi-Page -->
+        <div class="card-back">
+          <div class="card-back-inner" id="cardInner">
+            <div class="card-back-border" id="cardBorder"></div>
+
+            <!-- Page 0: Main Invitation -->
+            <div class="card-page active" data-theme="main">
+              <div class="card-page-content">
+                <div class="card-om">ௐ</div>
+                <p class="card-blessing">With the blessings of the Almighty<br/>and the grace of Lord Ganesha</p>
+                <div class="card-parents-row">
+                  <div class="card-parent">
+                    <p class="parent-label">Groom's Parents</p>
+                    <p class="parent-name">[Father's Name]</p>
+                    <p class="parent-amp">&</p>
+                    <p class="parent-name">[Mother's Name]</p>
+                  </div>
+                  <div class="card-parent-divider">🪷</div>
+                  <div class="card-parent">
+                    <p class="parent-label">Bride's Parents</p>
+                    <p class="parent-name">[Father's Name]</p>
+                    <p class="parent-amp">&</p>
+                    <p class="parent-name">[Mother's Name]</p>
+                  </div>
+                </div>
+                <p class="card-invite-line">Cordially invite you to celebrate the union of</p>
+                <div class="card-couple">
+                  <span class="card-groom-name">Yoogen</span>
+                  <span class="card-couple-amp">&</span>
+                  <span class="card-bride-name">Givaythaa</span>
+                </div>
+                <p class="card-closing">Your gracious presence and blessings<br/>would be a great honour</p>
+                <div class="card-closing-diyas">🪔 🪔 🪔</div>
+              </div>
+            </div>
+
+            <!-- Page 1: Bride Seeing -->
+            <div class="card-page" data-theme="bride-seeing">
+              <div class="card-page-content">
+                <div class="card-event-icon">🪷</div>
+                <h3 class="card-event-name">Bride Seeing Ceremony</h3>
+                <p class="card-event-aka">Pennu Paakkal</p>
+                <div class="card-event-divider"><span>✦</span></div>
+                <div class="card-details-box">
+                  <div class="card-detail-item"><span>📅</span><span>Date To Be Announced</span></div>
+                  <div class="card-detail-item"><span>⏰</span><span>Time To Be Announced</span></div>
+                  <div class="card-detail-item"><span>📍</span><span>Venue To Be Announced</span></div>
+                </div>
+                <p class="card-event-desc">The first step of our journey together — where two families meet and blessings begin to flow.</p>
+                <div class="card-closing-diyas">🪔 🪔 🪔</div>
+              </div>
+            </div>
+
+            <!-- Page 2: Groom Seeing -->
+            <div class="card-page" data-theme="groom-seeing">
+              <div class="card-page-content">
+                <div class="card-event-icon">🌸</div>
+                <h3 class="card-event-name">Groom Seeing Ceremony</h3>
+                <p class="card-event-aka">Mappillai Paarthal</p>
+                <div class="card-event-divider"><span>✦</span></div>
+                <div class="card-details-box">
+                  <div class="card-detail-item"><span>📅</span><span>Date To Be Announced</span></div>
+                  <div class="card-detail-item"><span>⏰</span><span>Time To Be Announced</span></div>
+                  <div class="card-detail-item"><span>📍</span><span>Venue To Be Announced</span></div>
+                </div>
+                <p class="card-event-desc">A heartfelt gathering where warmth, laughter, and love fill the room as families come together.</p>
+                <div class="card-closing-diyas">🪔 🪔 🪔</div>
+              </div>
+            </div>
+
+            <!-- Page 3: Engagement -->
+            <div class="card-page" data-theme="engagement">
+              <div class="card-page-content">
+                <div class="card-event-icon">💍</div>
+                <h3 class="card-event-name">Engagement Ceremony</h3>
+                <p class="card-event-aka">Nischayathartham</p>
+                <div class="card-event-divider"><span>✦</span></div>
+                <div class="card-details-box">
+                  <div class="card-detail-item"><span>📅</span><span>Date To Be Announced</span></div>
+                  <div class="card-detail-item"><span>⏰</span><span>Time To Be Announced</span></div>
+                  <div class="card-detail-item"><span>📍</span><span>Venue To Be Announced</span></div>
+                </div>
+                <p class="card-event-desc">The moment we seal our promise — with rings exchanged, hearts united, and a future written in love.</p>
+                <div class="card-closing-diyas">🪔 🪔 🪔</div>
+              </div>
+            </div>
+
+            <!-- Page 4: Mehendi -->
+            <div class="card-page" data-theme="mehendi">
+              <div class="card-page-content">
+                <div class="card-event-icon">🌿</div>
+                <h3 class="card-event-name">Mehendi Ceremony</h3>
+                <p class="card-event-aka">Marudhaani</p>
+                <div class="card-event-divider"><span>✦</span></div>
+                <div class="card-details-box">
+                  <div class="card-detail-item"><span>📅</span><span>Date To Be Announced</span></div>
+                  <div class="card-detail-item"><span>⏰</span><span>Time To Be Announced</span></div>
+                  <div class="card-detail-item"><span>📍</span><span>Venue To Be Announced</span></div>
+                </div>
+                <p class="card-event-desc">An evening of art, laughter, and tradition — as henna adorns hands with beautiful patterns of love.</p>
+                <div class="card-closing-diyas">🪔 🪔 🪔</div>
+              </div>
+            </div>
+
+            <!-- Page 5: Wedding -->
+            <div class="card-page" data-theme="wedding">
+              <div class="card-page-content">
+                <div class="card-event-icon">🔥</div>
+                <h3 class="card-event-name">Wedding Ceremony</h3>
+                <p class="card-event-aka">Thirumanam</p>
+                <div class="card-event-divider"><span>✦</span></div>
+                <div class="card-details-box">
+                  <div class="card-detail-item"><span>📅</span><span>Date To Be Announced</span></div>
+                  <div class="card-detail-item"><span>⏰</span><span>Time To Be Announced</span></div>
+                  <div class="card-detail-item"><span>📍</span><span>Venue To Be Announced</span></div>
+                </div>
+                <p class="card-event-desc">The sacred union — where two souls become one, blessed by tradition, surrounded by love.</p>
+                <div class="card-closing-diyas">🪔 🪔 🪔</div>
+              </div>
+            </div>
+
+            <!-- Page 6: Back of Card -->
+            <div class="card-page" data-theme="back">
+              <div class="card-page-content">
+                <div class="back-page-mandala"></div>
+                <div class="back-page-text">
+                  <p class="back-label">With Love</p>
+                  <p class="back-names">Yoogen<br/>&<br/>Givaythaa</p>
+                  <div class="back-ornament">✦ ❦ ✦</div>
+                  <p class="back-message">Thank you for being part<br/>of our beautiful journey</p>
+                  <div class="back-flowers">🌸 🪷 🌺 🪷 🌸</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Navigation -->
+            <div class="card-nav" id="cardNav">
+              <button class="card-nav-arrow card-prev" id="cardPrev">‹</button>
+              <div class="card-nav-dots" id="cardDots"></div>
+              <button class="card-nav-arrow card-next" id="cardNext">›</button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <p class="invitation-tap-hint" id="cardHint">✨ Tap the card to open ✨</p>
+    </div>
+  </section>
+  </template>
+
+  <!-- ========== LETTER & POPUP CARDS ========== -->
+  <section id="letter" class="letter-section">
+    <div class="section-header" data-animate="fade-up">
+      <p class="section-label">A Special Delivery</p>
+      <h2 class="section-title">Your Invitations</h2>
+      <div class="divider"><span class="divider-icon">❦</span></div>
+    </div>
+
+    <div class="letter-scene" data-animate="fade-up">
+      <!-- The Envelope -->
+      <div class="envelope-wrapper" id="envelopeWrapper">
+        <div class="envelope" id="envelope">
+          <div class="envelope-back"></div>
+          <div class="envelope-letter">
+            <!-- Manjal & Kumkum corner stains (both at each corner) -->
+            <div class="letter-stain letter-stain-tl"></div>
+            <div class="letter-stain letter-stain-br"></div>
+            <img src="ganesha-circle.png" alt="Ganesha" class="letter-ganesha" />
+            <p class="envelope-letter-invite">We invite you</p>
+            <p class="envelope-letter-text">together with their families</p>
+            <p class="envelope-letter-to">to the wedding of</p>
+            <p class="envelope-letter-names">Yoogen<span class="letter-amp">&</span>Givaythaa</p>
+          </div>
+          <div class="envelope-front"></div>
+          <div class="envelope-flap" id="envelopeFlap"></div>
+          <!-- Wax Seal Stamp -->
+          <div class="wax-seal" id="waxSeal">
+            <div class="seal-outer"></div>
+            <div class="seal-inner">
+              <svg class="seal-monogram" viewBox="0 0 50 52" fill="none" stroke="rgba(255,215,190,0.92)" stroke-linecap="round" stroke-linejoin="round">
+                <!-- G: large curve wrapping the whole monogram -->
+                <path d="M34 8 C26 2, 10 4, 8 18 C6 30, 12 42, 25 44 C34 45, 40 40, 40 32 C40 26, 36 24, 30 25 L25 25" stroke-width="2.4"/>
+                <!-- Y left arm -->
+                <path d="M14 10 C17 10, 21 16, 25 22" stroke-width="2.6"/>
+                <!-- Y right arm -->
+                <path d="M36 10 C33 10, 29 16, 25 22" stroke-width="2.6"/>
+                <!-- Y stem going down inside G -->
+                <path d="M25 22 L25 36" stroke-width="2.4"/>
+                <!-- Small flourish at base -->
+                <path d="M25 36 C23 39, 20 38, 19 36" stroke-width="1.8"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <p class="envelope-hint" id="envelopeHint">Break the seal</p>
+      </div>
+
+      <!-- Popup Mini Cards (hidden until envelope opens) -->
+      <div class="popup-cards" id="popupCards">
+        <div class="popup-card" data-popup="bride-seeing" style="--i:0">
+          <div class="popup-card-face popup-bride-seeing">
+            <h4>Bride Seeing</h4>
+            <p>Ponnu Parkkal</p>
+          </div>
+        </div>
+        <div class="popup-card" data-popup="groom-seeing" style="--i:1">
+          <div class="popup-card-face popup-groom-seeing">
+            <h4>Groom Seeing</h4>
+            <p>Mappillai Paarthal</p>
+          </div>
+        </div>
+        <div class="popup-card" data-popup="engagement" style="--i:2">
+          <div class="popup-card-face popup-engagement">
+            <h4>Engagement</h4>
+            <p>Nischayathartham</p>
+          </div>
+        </div>
+        <div class="popup-card" data-popup="rom" style="--i:3">
+          <div class="popup-card-face popup-rom">
+            <h4>ROM</h4>
+            <p>Registration of Marriage</p>
+          </div>
+        </div>
+        <div class="popup-card" data-popup="wedding" style="--i:4">
+          <div class="popup-card-face popup-wedding">
+            <h4>Wedding</h4>
+            <p>Thirumanam</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fullscreen Modal -->
+    <div class="card-modal" id="cardModal">
+      <div class="card-modal-overlay" id="cardModalOverlay"></div>
+      <div class="card-modal-body" id="cardModalBody">
+        <button class="modal-close" id="modalClose">✕</button>
+        <div class="modal-card-content" id="modalContent"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY ========== -->
+  <section id="gallery" class="gallery-section">
+    <div class="section-header" data-animate="fade-up">
+      <p class="section-label">Pages from Our Love Story</p>
+      <h2 class="section-title">Memories</h2>
+      <div class="divider">
+        <svg class="heart-doodle" viewBox="0 0 60 50" width="28" height="24">
+          <path d="M30 45 C30 45, 5 28, 5 16 C5 8, 12 3, 19 6 C23 8, 27 12, 30 18 C33 12, 37 8, 41 6 C48 3, 55 8, 55 16 C55 28, 30 45, 30 45Z" fill="none" stroke="#c9a84c" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <p class="scrapbook-subtitle">...a few of our favourite moments together</p>
+    </div>
+    <div class="scrapbook-grid" id="scrapbookGrid">
+      <div class="scrapbook-row">
+        <div class="scrapbook-item" style="--tilt: -3deg; --delay: 0">
+          <div class="polaroid">
+            <div class="polaroid-photo"><span class="photo-icon">📸</span><span class="photo-text">Memory 1</span></div>
+            <div class="polaroid-caption">Our beginning</div>
+          </div>
+        </div>
+        <div class="scrapbook-item" style="--tilt: 2.5deg; --delay: 1">
+          <div class="polaroid">
+            <div class="polaroid-photo"><span class="photo-icon">📸</span><span class="photo-text">Memory 2</span></div>
+            <div class="polaroid-caption">Adventures together</div>
+          </div>
+        </div>
+      </div>
+      <div class="scrapbook-row scrapbook-center">
+        <div class="scrapbook-item" style="--tilt: -1.5deg; --delay: 2">
+          <div class="polaroid polaroid-featured">
+            <div class="polaroid-photo"><span class="photo-icon">📸</span><span class="photo-text">Our Favourite</span></div>
+            <div class="polaroid-caption">Our favourite moment</div>
+          </div>
+        </div>
+      </div>
+      <div class="scrapbook-row">
+        <div class="scrapbook-item" style="--tilt: 3deg; --delay: 3">
+          <div class="polaroid">
+            <div class="polaroid-photo"><span class="photo-icon">📸</span><span class="photo-text">Memory 3</span></div>
+            <div class="polaroid-caption">Making memories</div>
+          </div>
+        </div>
+        <div class="scrapbook-item" style="--tilt: -2deg; --delay: 4">
+          <div class="polaroid">
+            <div class="polaroid-photo"><span class="photo-icon">📸</span><span class="photo-text">Memory 4</span></div>
+            <div class="polaroid-caption">Forever & always</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RSVP ========== -->
+  <section id="rsvp" class="rsvp-section">
+    <div class="section-header" data-animate="fade-up">
+      <p class="section-label">We'd Love To See You</p>
+      <h2 class="section-title">RSVP</h2>
+      <div class="divider"><span class="divider-icon">❦</span></div>
+    </div>
+
+    <div class="scroll-wrapper" id="scrollWrapper">
+      <div class="scroll-roll scroll-roll-top">
+        <div class="scroll-knob scroll-knob-left"></div>
+        <div class="scroll-roll-bar"></div>
+        <div class="scroll-knob scroll-knob-right"></div>
+      </div>
+      <div class="scroll-body">
+        <p class="scroll-invite-text" id="scrollInviteText">You are cordially invited to grace us with your presence</p>
+        <form class="rsvp-form" id="rsvpForm" onsubmit="handleRSVP(event)">
+          <div class="form-group">
+            <input type="text" id="rsvpName" placeholder="Your Full Name" required />
+          </div>
+          <div class="form-group">
+            <input type="tel" id="rsvpPhone" placeholder="Phone Number" required />
+          </div>
+          <div class="form-group">
+            <input type="number" id="rsvpGuests" placeholder="Number of Guests" min="1" max="10" required />
+          </div>
+          <div class="form-group">
+            <label class="checkbox-label">
+              <span>Which events will you attend?</span>
+            </label>
+            <div class="event-checkboxes">
+              <label><input type="checkbox" name="events" value="Bride Seeing" /> Bride Seeing</label>
+              <label><input type="checkbox" name="events" value="Groom Seeing" /> Groom Seeing</label>
+              <label><input type="checkbox" name="events" value="Engagement" /> Engagement</label>
+              <label><input type="checkbox" name="events" value="ROM" /> ROM</label>
+              <label><input type="checkbox" name="events" value="Wedding" /> Wedding</label>
+            </div>
+          </div>
+          <div class="form-group">
+            <textarea id="rsvpMessage" placeholder="A message for the couple (optional)" rows="3"></textarea>
+          </div>
+          <button type="submit" class="rsvp-btn" id="rsvpBtn">
+            <span class="btn-text">Send Your Blessings</span>
+            <span class="btn-sparkle">✨</span>
+            <span class="btn-spinner"></span>
+          </button>
+        </form>
+        <div class="rsvp-success" id="rsvpSuccess">
+          <p class="success-title">Thank You!</p>
+          <p class="success-name" id="successName"></p>
+          <p class="success-message">Your blessings mean the world to us.<br/>We can't wait to celebrate with you.</p>
+          <div class="success-diyas">🪔 🪔 🪔</div>
+        </div>
+      </div>
+      <div class="scroll-roll scroll-roll-bottom">
+        <div class="scroll-knob scroll-knob-left"></div>
+        <div class="scroll-roll-bar"></div>
+        <div class="scroll-knob scroll-knob-right"></div>
+      </div>
+      <div class="scroll-rolled-shadow"></div>
+      <p class="scroll-tap-hint">Tap to unroll</p>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <p class="footer-love">With love,</p>
+    <p class="footer-names">Yoogen & Givaythaa <span class="beating-heart">♥</span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
