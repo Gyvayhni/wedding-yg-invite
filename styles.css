@@ -186,7 +186,8 @@ body {
   font-size: 1.15rem;
   letter-spacing: 0.25em;
   text-transform: uppercase;
-  color: rgba(201, 168, 76, 0.6);
+  color: rgba(212, 183, 106, 0.95);
+  font-weight: 500;
   opacity: 0;
   z-index: 2;
   animation: splashTaglineReveal 1.2s ease 1.6s forwards;
